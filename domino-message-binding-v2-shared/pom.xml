@@ -56,9 +56,9 @@
   </developers>
 
   <scm>
-    <connection>scm:git@github.com:https://github.com/nalukit/domino-message-binding.git</connection>
-    <developerConnection>scm:git:git@github.com:https://github.com/nalukit/domino-message-binding.git</developerConnection>
-    <url>scm:git:https://github.com/https://github.com/nalukit/domino-message-binding</url>
+    <url>https://github.com/NaluKit/domino-message-binding-v2</url>
+    <connection>scm:git:https://github.com/NaluKit/domino-message-binding-v2.git</connection>
+    <developerConnection>scm:git:git@github.com:NaluKit/domino-message-binding-v2.git</developerConnection>
   </scm>
 
   <issueManagement>
