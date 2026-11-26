@@ -33,7 +33,7 @@
   <name>domino-message-binding-v2-processor</name>
   <description>Binding server messages to Domoni-UI widgets</description>
 
-  <url>https://github.com/frankhossfeld/domino-message-binding-v2</url>
+  <url>https://github.com/https://github.com/nalukit/domino-message-binding-v2</url>
   <inceptionYear>2019</inceptionYear>
 
   <licenses>
@@ -57,14 +57,14 @@
   </developers>
 
   <scm>
-    <connection>scm:git@github.com:frankhossfeld/domino-message-binding.git</connection>
-    <developerConnection>scm:git:git@github.com:frankhossfeld/domino-message-binding.git</developerConnection>
-    <url>scm:git:https://github.com/frankhossfeld/domino-message-binding</url>
+    <connection>scm:git@github.com:https://github.com/nalukit/domino-message-binding.git</connection>
+    <developerConnection>scm:git:git@github.com:https://github.com/nalukit/domino-message-binding.git</developerConnection>
+    <url>scm:git:https://github.com/https://github.com/nalukit/domino-message-binding</url>
   </scm>
 
   <issueManagement>
     <system>GitHub</system>
-    <url>https://github.com/frankhossfeld/domino-message-binding/issues</url>
+    <url>https://github.com/https://github.com/nalukit/domino-message-binding/issues</url>
   </issueManagement>
 
   <properties>
